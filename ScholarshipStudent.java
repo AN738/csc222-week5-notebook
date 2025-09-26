@@ -1,4 +1,4 @@
-public class ScholarshipStudent {
+public class ScholarshipStudent extends Student {
     private double scholarshipAmount;
     private String scholarshipName;
 

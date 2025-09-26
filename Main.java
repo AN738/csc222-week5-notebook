@@ -41,7 +41,7 @@ public class Main {
         // -----------------------------
         while (true) {
 
-            String choice = prompt(sc, "Enter type (student/workstudy/quit): ").toLowerCase();
+            String choice = prompt(sc, "Enter type (student/workstudy/scholarship/quit): ").toLowerCase();
 
             if (choice.equals("quit")) {
                 // exit loop, then display all entries
